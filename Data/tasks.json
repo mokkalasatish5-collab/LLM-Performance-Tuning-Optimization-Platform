@@ -1,0 +1,20 @@
+[
+  {
+    "id": "T1",
+    "task": "Summarize",
+    "input": "Alice likes apples. She goes to the market. She buys five apples and gives two to Bob.",
+    "expected": "Alice bought five apples and gave two to Bob."
+  },
+  {
+    "id": "T2",
+    "task": "QA",
+    "input": "Document: John has 3 cats and 2 dogs. Question: How many pets does John have?",
+    "expected": "5"
+  },
+  {
+    "id": "T3",
+    "task": "Factuality",
+    "input": "The Eiffel Tower is in Paris and was built in 1889.",
+    "expected": "Eiffel Tower in Paris 1889"
+  }
+]

@@ -1,0 +1,25 @@
+# config.yaml - edit to add your model endpoints / keys
+models:
+  gpt4o:
+    provider: openai
+    api_key_env: OPENAI_API_KEY
+    model_name: "gpt-4o"            # change to your model name
+  llama2:
+    provider: local_transformers
+    model_id: "meta-llama/Llama-2-7b"  # example; ensure you can load locally
+  mistral:
+    provider: hf_inference
+    api_key_env: HUGGINGFACE_API_KEY
+    model_name: "mistralai/mistral-7b"
+benchmark:
+  latency:
+    runs_per_prompt: 3
+  accuracy:
+    metric: "exact_match"  # options: exact_match, f1, bleu
+  hallucination:
+    enabled: true
+  memory:
+    measure_process: true
+output:
+  results_csv: "results/benchmarks.csv"
+  dashboard_html: "results/dashboard.html"

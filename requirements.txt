@@ -1,0 +1,25 @@
+# core
+PyYAML>=6.0
+requests>=2.28.0
+pandas>=2.0
+numpy>=1.23
+tqdm>=4.65
+
+# model & tokenizers (optional)
+openai>=1.0.0
+transformers>=4.30.0
+accelerate>=0.21.0
+
+# system & profiling
+psutil>=5.9
+memory-profiler>=0.73
+
+# evaluation / metrics
+nltk>=3.8
+scikit-learn>=1.2
+
+# plotting
+plotly>=5.15
+
+# web (optional)
+flask>=2.2
